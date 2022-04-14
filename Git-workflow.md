@@ -15,4 +15,8 @@
 5.2. Add reviwers  
 5.3. Put label  
 5.4. Name it the same as your branch
-6. Squash and merge(another type of merging PR in github) your PR
+6. Squash and merge(another type of merging PR in github) your PR  
+  
+  
+Helpful:  
+[Git flow workflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow)
