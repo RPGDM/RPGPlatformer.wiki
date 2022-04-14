@@ -11,8 +11,8 @@
 4. Fix all merge conflicts  
 4.1. If some changes added -> commit and push
 5. Create PR to develop  
-5.1. Assign yourself
-5.2. Add reviwers
-5.3. Put label
+5.1. Assign yourself  
+5.2. Add reviwers  
+5.3. Put label  
 5.4. Name it the same as your branch
 6. Squash and merge(another type of merging PR in github) your PR
