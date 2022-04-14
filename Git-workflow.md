@@ -18,5 +18,5 @@
 6. Squash and merge(another type of merging PR in github) your PR  
   
   
-Helpful:  
+## Helpful:  
 [Git flow workflow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow)
