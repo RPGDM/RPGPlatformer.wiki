@@ -3,12 +3,6 @@
 ## After taking a task into sprint and self-assigning you need:
 1. Update your branch to up to date
 2. Сreate a new branch and name it according to the branch naming strategy
-> Branch naming strategy 
- > 1. feature branch  - **feature/RPGDM-{_task number_}-{_task summary_}**
- > 2. bug branch  - **bug/RPGDM-{_bug number_}-{_bug solution_}**  
->> Example:  
- >> 1. feature/RPGDM-10-circle-ci-integration
- >> 2. bug/RPGDM-33-endless-falling-fixed  
 
 ## After you end your task and pushed all changes to remote:
 1. Switch branch to develop and update her 
