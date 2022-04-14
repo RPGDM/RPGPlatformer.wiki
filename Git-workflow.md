@@ -14,4 +14,5 @@
 5.1. Assign yourself
 5.2. Add reviwers
 5.3. Put label
-6. Squash and merge(another type of merging pr in github) ypur PR
+5.4. Name it the same as your branch
+6. Squash and merge(another type of merging PR in github) your PR
