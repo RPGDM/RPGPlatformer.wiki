@@ -8,9 +8,9 @@
 1. Switch branch to develop and update her 
 2. Return back to your branch
 3. Rebase on develop('git rebase develop')
-4. Fix all merge conflicts
+4. Fix all merge conflicts  
 4.1. If some changes added -> commit and push
-5. Create PR to develop
+5. Create PR to develop  
 5.1. Assign yourself
 5.2. Add reviwers
 5.3. Put label
