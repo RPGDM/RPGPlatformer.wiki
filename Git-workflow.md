@@ -2,8 +2,8 @@
 
 ## After taking a task into sprint and self-assigning you need:
 1. Update your branch to up to date
-2. Сreate a new branch and name it according to the branch naming strategy
-[Branch naming strategy](https://github.com/RPGDM/RPGPlatformer/wiki/Branch-naming-strategy)
+2. Сreate a new branch and name it according to the 
+[branch naming strategy](https://github.com/RPGDM/RPGPlatformer/wiki/Branch-naming-strategy)
 ## After you end your task and pushed all changes to remote:
 1. Switch branch to develop and update her 
 2. Return back to your branch
